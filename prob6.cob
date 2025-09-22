@@ -1,0 +1,28 @@
+      IDENTIFICATION DIVISION.
+       PROGRAM-ID. PROB6-GRADE-AVERAGE.
+       AUTHOR. JADE CASANO.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01  PRELIM               PIC 9(3).
+       01  MIDTERMS             PIC 9(3).
+       01  FINALS               PIC 9(3).
+       01  AVERAGE              PIC 9(3)V99.
+
+       PROCEDURE DIVISION.
+           DISPLAY "-^-=GRADE AVERAGE CALCULATOR=-^-".
+
+           DISPLAY "INPUT PRELIM GRADE: ".
+           ACCEPT PRELIM.
+
+           DISPLAY "INPUT MIDTERM GRADE: ".
+           ACCEPT MIDTERMS.
+
+           DISPLAY "INPUT FINALS GRADE: ".
+           ACCEPT FINALS.
+
+           COMPUTE AVERAGE = (PRELIM + MIDTERMS + FINALS) / 3.
+
+           DISPLAY "YOUR AVERAGE IS: " AVERAGE.
+
+           STOP RUN.

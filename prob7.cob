@@ -1,0 +1,25 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. PROB7-SQUAREandCUBE.
+       AUTHOR. JADE CASANO.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01  NUMBER1             PIC 9(5).
+       01  CUBE                PIC 9(15).
+       01  SQUARE              PIC 9(10).
+
+       PROCEDURE DIVISION.
+       DISPLAY "<->-<->SQUARE AND CUBE OF A NUMBER<->-<->" 
+
+       DISPLAY "INPUT A NUMBER (MAX: 5 DIGITS)".
+       ACCEPT NUMBER1.
+
+       MULTIPLY NUMBER1 BY NUMBER1 GIVING SQUARE.
+
+       MULTIPLY SQUARE BY NUMBER1 GIVING CUBE.
+       
+       DISPLAY "<*<*<*RESULTS*>*>*>"
+       DISPLAY "SQUARE: " SQUARE.
+       DISPLAY "CUBE: " CUBE.
+
+       STOP RUN.
